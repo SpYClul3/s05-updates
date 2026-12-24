@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "1.8.1",
-  "apkUrl": "https://raw.githubusercontent.com/SpYClul3/s05-updates/main/apk/s05-1.8.1.apk",
-  "sha256": "fdc873cd3820e2a596f1a7aed3fa7f5e1aa2f54e6ed065bf2e43c6ec0c5adf4a",
-  "size": 28526772,
-  "notes": "แก้หน้าต่างลอยกะพริบ ลดการสแกน และเพิ่มการอัปเดตในแอป"
+  "versionCode": 12,
+  "versionName": "1.8.2",
+  "apkUrl": "https://raw.githubusercontent.com/SpYClul3/s05-updates/main/apk/s05-1.8.2.apk",
+  "sha256": "a050819bfc3dd013fa54c6edc3123e464f23c445cdb0d48efe6a17613a92efb1",
+  "size": 28559540,
+  "notes": "เพิ่มสำรอง/กู้คืนประวัติ บันทึกการชาร์จ และบอกกำไรถ้าต้องวิ่งเปล่ากลับจากงานไกล"
 }
