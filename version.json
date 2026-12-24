@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "1.8.2",
-  "apkUrl": "https://raw.githubusercontent.com/SpYClul3/s05-updates/main/apk/s05-1.8.2.apk",
-  "sha256": "a050819bfc3dd013fa54c6edc3123e464f23c445cdb0d48efe6a17613a92efb1",
-  "size": 28559540,
-  "notes": "เพิ่มสำรอง/กู้คืนประวัติ บันทึกการชาร์จ และบอกกำไรถ้าต้องวิ่งเปล่ากลับจากงานไกล"
+  "versionCode": 13,
+  "versionName": "1.8.3",
+  "apkUrl": "https://raw.githubusercontent.com/SpYClul3/s05-updates/main/apk/s05-1.8.3.apk",
+  "sha256": "14e8302d4de11668a1dc2bacc3d68a9d430e857bc80cfabe25e03c8b01d933f1",
+  "size": 28559536,
+  "notes": "แก้โหมดสแกนหยุดหลังเจองานแรก เสียงเพลงเบาค้าง และการ์ดเด้งซ้ำ"
 }
